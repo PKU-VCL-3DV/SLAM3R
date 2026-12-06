@@ -10,17 +10,17 @@ TL;DR: A real-time RGB SLAM system that performs dense 3D reconstruction via poi
  <p align="center">
     <a href="https://ly-kc.github.io/">Yuzheng Liu*</a>
     ·
-    <a href="https://siyandong.github.io/">Siyan Dong*</a>
+    <a href="https://siyandong.github.io/">Siyan Dong*†</a>
     ·
     <a href="https://ffrivera0.github.io/">Shuzhe Wang</a>
     ·
     <a href="https://yd-yin.github.io/">Yingda Yin</a>
     ·
-    <a href="https://yanchaoyang.github.io/">Yanchao Yang</a>
+    <a href="https://yanchaoyang.github.io/">Yanchao Yang†</a>
     ·
     <a href="https://fqnchina.github.io/">Qingnan Fan</a>
     ·
-    <a href="https://baoquanchen.info/">Baoquan Chen</a>
+    <a href="https://baoquanchen.info/">Baoquan Chen†</a>
   </p>
   <h3 align="center"><a href="https://arxiv.org/abs/2412.09401">Paper</a> | <a href="https://www.youtube.com/watch?v=V1SHYkCTqHc">Video</a> | <a href="https://drive.google.com/file/d/1H631eKi6Vz-ijHcKt1JGyio-puxIYBvJ/view?usp=drive_link">Poster</a> </h3>
 <!-- <div style="line-height: 1;" align=center>
@@ -44,6 +44,8 @@ TL;DR: A real-time RGB SLAM system that performs dense 3D reconstruction via poi
 
 
 ## News
+
+* **2026-12:** **SLAM3R-V2** has been released. Check it out at: https://github.com/PKU-VCL-3DV/SLAM3R-V2.
 
 * **2025-10:** We have released the code for **online reconstruction and visualization**.
 
@@ -219,11 +221,13 @@ bash ./scripts/train_l2w.sh
 
 If you find our work helpful in your research, please consider citing: 
 ```
-@article{slam3r,
-  title={SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos},
+@inproceedings{liu2025slam3r,
+  title={Slam3r: Real-time dense scene reconstruction from monocular rgb videos},
   author={Liu, Yuzheng and Dong, Siyan and Wang, Shuzhe and Yin, Yingda and Yang, Yanchao and Fan, Qingnan and Chen, Baoquan},
-  journal={arXiv preprint arXiv:2412.09401},
-  year={2024}
+  booktitle={2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={16651--16662},
+  year={2025},
+  organization={IEEE}
 }
 ```
 
